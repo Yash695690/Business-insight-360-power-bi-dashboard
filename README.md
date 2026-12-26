@@ -65,3 +65,31 @@ The dashboard layout, report pages, visualisations and interactive features were
 Yash Joshi
 
 Aspiring Data Analyst | Power BI | Excel | SQL
+
+
+## Dashboard Preview
+
+### Home Page
+![Home Page](Screenshots/Home_Page.png)
+
+### Finance View
+![Finance View](Screenshots/Finance_View.png)
+
+### Sales View
+![Sales View](Screenshots/Sales_View.png)
+
+### Marketing View
+![Marketing View](Screenshots/Marketing_View.png)
+
+### Supply Chain View
+![Supply Chain View](Screenshots/Supply_Chain_View.png)
+
+### Executive View
+![Executive View](Screenshots/Executive_View.png)
+
+### Information Page
+![Information Page](Screenshots/Information_Page.png)
+
+### Support Page
+![Support Page](Screenshots/Support_Page.png)
+
