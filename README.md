@@ -58,9 +58,11 @@ Through this project, I practised developing multi-page Power BI reports, creati
 
 ## Project Reference and Acknowledgement
 
-This project is a redesigned and customised implementation developed for learning and portfolio purposes, using an existing Business 360 project as a reference.
+This project was learned and developed as part of my Power BI learning journey through Codebasics.
 
-The dashboard layout, report pages, visualisations and interactive features were recreated and customised as part of my hands-on Power BI learning journey.
+After learning the original Business 360 project concepts, I redesigned and customised the dashboard by applying additional design ideas and Power BI features.
+
+Special thanks to Codebasics for providing the learning resources and guidance.
 
 Yash Joshi
 

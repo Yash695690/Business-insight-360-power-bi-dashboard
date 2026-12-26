@@ -50,3 +50,8 @@ This project provided practical experience in:
 ## 6. Project Note
 
 This is a redesigned and customised learning implementation based on an existing Business 360 reference project. It was developed for hands-on practice and portfolio development.
+
+## Learning Background
+
+The Business 360 project was learned through Codebasics. The dashboard was subsequently redesigned and customised as part of my continued learning and practical implementation in Power BI.
+
